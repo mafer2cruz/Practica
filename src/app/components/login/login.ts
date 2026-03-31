@@ -18,7 +18,7 @@ export class Login {
   mensajeError = ''; // Variable para el texto del error
 
   login() {
-    // Validación básica de campos vacíos (Requisito de Validaciones)
+    // Validación 
     if (!this.usuario || !this.password) {
       this.error = true;
       this.mensajeError = 'Por favor, completa todos los campos.';
